@@ -1,17 +1,3 @@
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -207,7 +193,7 @@
       <a class="nav-link" href="../hedge-fund-activity.html">Consensus Buys &amp; Sells</a>
       <a class="nav-link" href="../portfolio-overlap.html">Fund Comparison</a>
       <a class="nav-link" href="../filing-calendar.html">13F Filing Calendar</a>
-        <a class="nav-link" href="../congress.html">Congressional Trades</a>
+      <a class="nav-link" href="../congress.html">Congressional Trades</a>
       <a class="nav-link" href="../insider-activity.html">Insider Trading</a>
       <a class="nav-link" href="../faq.html">FAQ</a>
       <a class="nav-link" href="../about.html">About</a>
@@ -249,7 +235,7 @@
   </div>
   <div id="table-container"><div class="loading">Fetching holdings data...</div></div>
   <div id="table-footnote" style="display:none; margin-top:0.75rem; font-family:'DM Mono',monospace; font-size:0.68rem; color:#8a8780; line-height:1.8;">
-    * Reported price is not an actual purchase or sale price. It is the price as of the last portfolio date.<br/>
+- Reported price is not an actual purchase or sale price. It is the price as of the last portfolio date.<br/>
     † Long stock value, share counts, and period-over-period changes exclude options positions (PUT/CALL), which are shown in the Option column for reference only.
   </div>
 </main>
@@ -264,6 +250,7 @@
   // Static fund page slug map — mirrors generate_fund_pages.py slug logic
   const FUND_SLUG_OVERRIDES = {
     pershing:              'pershing-square-13f-holdings',
+    pershing_square:       'pershing-square-13f-holdings',
     greenlight:            'greenlight-capital-13f-holdings',
     longleaf:              'longleaf-partners-13f-holdings',
     sequoia:               'sequoia-fund-13f-holdings',
@@ -283,7 +270,7 @@
     return slug + '-13f-holdings';
   }
 
-  const fundId = "valueact";
+  const fundId = params.get("fund") || "pershing_square";
 
   let FUND_CONFIG   = null;
   let allQuarters   = [];
@@ -338,7 +325,8 @@
         avatarImg.onload  = () => { avatarImg.style.display = "block"; avatarInitials.style.display = "none"; };
         avatarImg.onerror = () => { avatarImg.style.display = "none";  avatarInitials.style.display = ""; };
       } else if (bioSlug) {
-        managerEl.innerHTML = `<a href="../${bioSlug}.html" style="color:#2563eb !important;text-decoration:none;font-size:0.95rem;font-family:var(--mono);">${managerOnly} (see Bio)</a>`;
+        const bioHref = bioSlug.endsWith("-portfolio") ? `${bioSlug}.html` : `${bioSlug}-portfolio.html`;
+        managerEl.innerHTML = `<a href="${bioHref}" style="color:#2563eb !important;text-decoration:none;font-size:0.95rem;font-family:var(--mono);">${managerOnly} (see Bio)</a>`;
         // Avatar — load image, fallback to initials
         const avatarImg      = document.getElementById("fund-avatar-img");
         const avatarInitials = document.getElementById("fund-avatar-initials");
@@ -392,8 +380,10 @@
   // ── Quarter switcher — all data already loaded, just re-render ──
   function switchQuarter(q) {
     activeQ = q;
+    const m = q.match(/^(\d{4})Q(\d)$/);
+    const qLabel = m ? `Q${m[2]} ${m[1]}` : q;
     document.querySelectorAll(".q-btn").forEach(b =>
-      b.classList.toggle("active", b.textContent === q)
+      b.classList.toggle("active", b.textContent === qLabel)
     );
     renderTable();
   }
