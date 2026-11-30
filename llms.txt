@@ -1177,6 +1177,7 @@ Each stock page shows which tracked hedge funds hold the stock, shares and portf
 - [Pernod-Ricard SA-Unspon ADR (714264207)](https://13fai.com/stocks/714264207-hedge-fund-ownership.html)
 - [PERSHING SQUARE TONTINE HLDG (71531R109)](https://13fai.com/stocks/71531R109-hedge-fund-ownership.html)
 - [PERSHING SQUARE TONTINE HLDG (71531R117)](https://13fai.com/stocks/71531R117-hedge-fund-ownership.html)
+- [PERSHING SQUARE USA LTD (71531T105)](https://13fai.com/stocks/71531T105-hedge-fund-ownership.html)
 - [PETCO HEALTH & WELLNESS CO I (71601V105)](https://13fai.com/stocks/71601V105-hedge-fund-ownership.html)
 - [PETMED EXPRESS INC (716382106)](https://13fai.com/stocks/716382106-hedge-fund-ownership.html)
 - [PHOENIX BIOTECH ACQUISITION CORP (71902K105)](https://13fai.com/stocks/71902K105-hedge-fund-ownership.html)
