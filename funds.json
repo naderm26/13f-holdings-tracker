@@ -301,12 +301,13 @@
     "name": "Patient Capital Management (Samantha McLemore)",
     "cik": "0001854794"
   },
-  {
-    "id": "pershing",
-    "name": "Pershing Square Capital Management (Bill Ackman)",
-    "cik": "0001336528",
-    "bio_slug": "bill-ackman-portfolio"
-  },
+{
+  "id": "pershing_square",
+  "name": "Pershing Square Capital Management",
+  "cik": "0002026053",
+  "value_multiplier": 1,
+  "bio_slug": "bill-ackman"
+},
   {
     "id": "polen",
     "name": "Polen Capital Management",
