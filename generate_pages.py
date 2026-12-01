@@ -28,6 +28,7 @@ PAGES_BASE = ""  # Custom domain — no base path needed
 # ── Fund page URL helper — mirrors generate_fund_pages.py slug logic ──────────
 
 FUND_SLUG_OVERRIDES = {
+    "pershing_square":       "pershing-square-13f-holdings",
     "pershing":              "pershing-square-13f-holdings",
     "greenlight":            "greenlight-capital-13f-holdings",
     "longleaf":              "longleaf-partners-13f-holdings",
