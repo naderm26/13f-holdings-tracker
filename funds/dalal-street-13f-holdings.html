@@ -464,21 +464,21 @@
     const [qYear, qNum] = activeQ.split("Q");
     const qLabel = `Q${qNum} ${qYear}`;
 
-    // Ticker link — ticker only, fallback to company name
+// Ticker link — ticker only, fallback to company name
     const stockLink = r => {
       const t = tickerMap[r.cusip] || null;
       const display = t || r.company;
       const href = t
-        ? `stock.html?ticker=${encodeURIComponent(t)}`
-        : `stock.html?cusip=${encodeURIComponent(r.cusip)}`;
+        ? `/stock.html?ticker=${encodeURIComponent(t)}`
+        : `/stock.html?cusip=${encodeURIComponent(r.cusip)}`;
       return `<a class="ins-ticker" href="${href}">${display}</a>`;
     };
     const stockLinkFromCusip = (cusip, company) => {
       const t = tickerMap[cusip] || null;
       const display = t || company;
       const href = t
-        ? `stock.html?ticker=${encodeURIComponent(t)}`
-        : `stock.html?cusip=${encodeURIComponent(cusip)}`;
+        ? `/stock.html?ticker=${encodeURIComponent(t)}`
+        : `/stock.html?cusip=${encodeURIComponent(cusip)}`;
       return `<a class="ins-ticker" href="${href}">${display}</a>`;
     };
 
