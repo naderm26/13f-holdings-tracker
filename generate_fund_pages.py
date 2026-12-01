@@ -29,6 +29,7 @@ def make_slug(fund):
     """Generate URL slug from fund name. e.g. 'Berkshire Hathaway (Warren Buffett)' -> 'berkshire-hathaway-13f-holdings'"""
     SLUG_OVERRIDES = {
         "pershing":             "pershing-square-13f-holdings",
+        "pershing_square":      "pershing-square-13f-holdings",
         "greenlight":           "greenlight-capital-13f-holdings",
         "longleaf":             "longleaf-partners-13f-holdings",
         "sequoia":              "sequoia-fund-13f-holdings",
