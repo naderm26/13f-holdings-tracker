@@ -250,11 +250,6 @@
     "bio_slug": "mason-hawkins-portfolio"
   },
   {
-    "id": "makaira",
-    "name": "Makaira Partners (Tom Bancroft)",
-    "cik": "0001540866"
-  },
-  {
     "id": "markel",
     "name": "Markel Group (Tom Gayner)",
     "cik": "0001096343"
@@ -289,12 +284,6 @@
     "id": "oaktree",
     "name": "Oaktree Capital Management (Howard Marks)",
     "cik": "0000949509"
-  },
-  {
-    "id": "olstein",
-    "name": "Olstein Capital Management (Robert Olstein)",
-    "cik": "0000947996",
-    "value_multiplier": 1000
   },
   {
     "id": "patient_capital",
