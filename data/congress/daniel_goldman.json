@@ -7,8 +7,22 @@
   "district": "NY-10",
   "chamber": "House",
   "title": "U.S. Representative",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-08",
   "trades": [
+    {
+      "member": "Daniel Goldman",
+      "filing_year": "2026",
+      "doc_id": "20037942",
+      "asset": "Taboola.com Ltd. - Ordinary Shares",
+      "asset_clean": "Taboola.com Ltd.",
+      "asset_type": "",
+      "ticker": "TBLA",
+      "transaction": "Sale",
+      "date": "11/16/2026",
+      "date_iso": "2026-11-16",
+      "amount_range": "$1,001 - $15,000",
+      "amount_mid": 8000
+    },
     {
       "member": "Daniel Goldman",
       "filing_year": "2025",
