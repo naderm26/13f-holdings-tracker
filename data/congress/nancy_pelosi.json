@@ -7,8 +7,22 @@
   "district": "CA-11",
   "chamber": "House",
   "title": "House Minority Leader",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-15",
   "trades": [
+    {
+      "member": "Nancy Pelosi",
+      "filing_year": "2026",
+      "doc_id": "20037991",
+      "asset": "SP 1635 Chestnut Street",
+      "asset_clean": "SP 1635 Chestnut Street",
+      "asset_type": "",
+      "ticker": null,
+      "transaction": "Purchase",
+      "date": "11/16/2026",
+      "date_iso": "2026-11-16",
+      "amount_range": "$1,000,001 - $5,000,000",
+      "amount_mid": 3000000
+    },
     {
       "member": "Nancy Pelosi",
       "filing_year": "2026",
